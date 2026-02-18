@@ -1,0 +1,133 @@
+body {
+  margin: 0;
+  height: 120vh;
+  background:
+    linear-gradient(to bottom, rgba(0,0,0,0) 60%, rgba(0,0,0,0.7)),
+    linear-gradient(
+      90deg,
+      #0a0f1c 0%,
+      #0d1b2a 30%,
+      #132f4c 50%,
+      #0d1b2a 70%,
+      #0a0f1c 100%
+    );
+}
+
+
+
+.title {
+    text-align:center;
+    margin-top: 30px;
+    color:white;
+    font-family: 'Dynapuff', cursive;
+    font-size: 120px;
+    text-shadow: 0 0 10px white;
+    text-decoration: underline;
+    
+}
+
+.AboutP {
+  margin: 30px auto;
+  max-width: 600px;
+  color: white;
+  font-family: 'DynaPuff', cursive;
+  font-size: 30px;
+  text-shadow: 0 0 10px white;
+  text-align: center;
+}
+
+    
+
+
+.hero {
+    height:65vh;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.btn-group {
+  display: flex;
+  flex-direction: column;   /* stack vertically */
+  gap: 20px;                /* space between */
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 24px 60px;
+  text-decoration: none;   /* remove blue underline */
+  font-family: 'DynaPuff', cursive;
+  font-size: 36px;
+
+  color: rgb(255, 255, 255);
+
+  background: rgba(0, 0, 0, 0.1); /* transparent glass look */
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+
+  backdrop-filter: blur(5px); /* nice glass effect */
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.08);
+  box-shadow: 0 0 15px #1e90ff;
+}
+
+.social-links {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.icon-btn {
+  width: 150px;
+  height: 150px;
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+  text-decoration: none;
+
+  background: rgba(255, 255, 255, 0.10);
+  border: 2px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(6px);
+
+  color: white;
+  font-size: 70px;
+
+  transition: 0.25s ease;
+}
+
+.icon-btn:hover {
+  transform: translateY(-6px) scale(1.06);
+  background: rgba(255, 255, 255, 0.18);
+  border-color: rgba(30, 144, 255, 0.8);
+  box-shadow: 0 0 18px rgba(30, 144, 255, 0.6);
+}
+
+.back-arrow {
+  position: fixed;      /* stays in place */
+  top: 30px;
+  left: 30px;
+
+  font-size: 22px;
+  text-decoration: none;
+  color: white;
+
+  background: rgba(255,255,255,0.1);
+  padding: 8px 14px;
+  border-radius: 8px;
+
+  transition: 0.3s ease;
+}
+.back-arrow:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateX(-5px);
+}
+
